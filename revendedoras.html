@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pendurai para revendedoras: fale a venda, ele anota e lembra de cobrar</title>
+<meta name="description" content="Caderno de fiado no celular para revendedoras e consultoras. Você fala a venda, o Pendurai anota, lembra o dia de cobrar e abre o WhatsApp com a mensagem e o Pix no valor certo.">
+<meta name="theme-color" content="#2446D0">
+<meta property="og:title" content="Pendurai para revendedoras: fale a venda, ele anota e lembra de cobrar">
+<meta property="og:description" content="Caderno de fiado no celular para revendedoras e consultoras. Você fala a venda, o Pendurai anota, lembra o dia de cobrar e abre o WhatsApp com a mensagem e o Pix no valor certo.">
+<meta property="og:image" content="https://pendurai.github.io/img/tela-confere.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" href="fontes/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.remove('sem-js')</script>
+</head>
+<body data-zap-msg="Oi! Sou revendedora e quero entrar na lista do Pendurai.">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="capa" data-loop>
+  <span class="luz a" aria-hidden="true"></span><span class="luz b" aria-hidden="true"></span>
+  <div class="miolo topo">
+    <a class="marca" href="index.html"><img src="img/icone.png" alt="" width="42" height="42">Pendurai</a>
+    <nav aria-label="Atalhos"><a class="so-pc" href="index.html">Vende em loja ou salão?</a><a href="#preco">Preço</a></nav>
+  </div>
+  <div class="miolo corpo" id="conteudo">
+    <div>
+      <h1><span class="linha"><span>Anote suas vendas</span></span><span class="linha"><span>fiado falando</span></span><span class="linha"><span>no celular.</span></span></h1>
+      <p class="sub">Funciona assim: você fala “Maria levou um anel de prata de 80 reais, paga sexta”. O Pendurai anota a venda na ficha da Maria, te avisa na sexta e deixa a mensagem de cobrança pronta no WhatsApp, com o Pix. Sem caderno de papel e sem fazer conta.</p>
+      <div class="acao">
+        <a class="botao " data-zap href="#lista"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5A9.4 9.4 0 0 0 3.9 16.7L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Zm0 17a7.6 7.6 0 0 1-3.9-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.6 7.6 0 1 1 12 19.5Zm4.2-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.2 6.2 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3Z"/></svg>Quero entrar na lista</a>
+        <small><span class="ponto" aria-hidden="true"></span>Grátis até 10 clientes, sem prazo. Em teste fechado na Google Play: avisamos você quando abrir.</small>
+      </div>
+    </div>
+    <div class="palco" data-palco>
+      <span class="obj s1" aria-hidden="true"><img src="img/sacola.webp" alt="" width="200" height="200"></span><span class="obj s2" aria-hidden="true"><img src="img/carteira.webp" alt="" width="200" height="200"></span><span class="obj s3" aria-hidden="true"><img src="img/agenda.webp" alt="" width="200" height="200"></span><span class="obj s4" aria-hidden="true"><img src="img/caderno.webp" alt="" width="200" height="200"></span>
+      <div class="toast" aria-hidden="true"><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span><b>Anotado!</b><span data-toast>Maria · 1 anel de prata · R$ 80,00</span></span></div>
+      <div class="inclina"><div class="celular"><img src="img/tela-confere.webp" width="780" height="1688" fetchpriority="high" alt="Tela real do Pendurai chamada Confere aí: cliente Maria Souza, 1 anel de prata, R$ 80,00, vence em 25/12/2026. Dados de exemplo."></div></div>
+      <script type="application/json" data-toasts>["Maria · 1 anel de prata · R$ 80,00", "Marta · 1 perfume · 2x de R$ 44,95", "Rose · 1 batom · R$ 30,00", "Joana · 1 calça · R$ 120,00"]</script>
+    </div>
+  </div>
+</header>
+
+<div class="fita" data-loop aria-label="Exemplos de frases que o app entende">
+  <div class="trilho"><span>“Maria levou um anel de prata, 80 reais, paga sexta” <b>R$ 80,00</b></span><span>“Vendi um perfume pra Marta, R$ 89,90, em 2 vezes” <b>2x de R$ 44,95</b></span><span>“Rose levou um batom de 30 pila” <b>R$ 30,00</b></span><span>“Joana levou uma calça de 120 reais, paga dia 10” <b>R$ 120,00</b></span><span aria-hidden="true" style="display:contents"><span>“Maria levou um anel de prata, 80 reais, paga sexta” <b>R$ 80,00</b></span><span>“Vendi um perfume pra Marta, R$ 89,90, em 2 vezes” <b>2x de R$ 44,95</b></span><span>“Rose levou um batom de 30 pila” <b>R$ 30,00</b></span><span>“Joana levou uma calça de 120 reais, paga dia 10” <b>R$ 120,00</b></span></span></div>
+</div>
+
+<main>
+  <section id="experimente">
+    <div class="miolo teste">
+      <div class="mic-area revela">
+        <h2>Experimente falar uma venda</h2>
+        <p class="intro">Toque no microfone ou escolha uma frase. O resultado é o que o leitor de voz do app anota para ela.</p>
+        <button type="button" class="mic" data-mic aria-label="Ouvir a próxima frase de exemplo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 0 0-7 0v6A3.5 3.5 0 0 0 12 15Zm6-3.5a6 6 0 0 1-12 0H4.2a7.8 7.8 0 0 0 6.9 7.7V22h1.8v-2.8a7.8 7.8 0 0 0 6.9-7.7H18Z"/></svg></button>
+        <p class="mic-legenda">Toque e veja</p>
+        <ul class="frases" aria-label="Frases de exemplo">
+          <li><button type="button" class="chip" aria-pressed="true">Anel, paga sexta</button></li>
+          <li><button type="button" class="chip" aria-pressed="false">Perfume em 2 vezes</button></li>
+          <li><button type="button" class="chip" aria-pressed="false">Batom de 30 pila</button></li>
+          <li><button type="button" class="chip" aria-pressed="false">Calça, paga dia 10</button></li>
+        </ul>
+      </div>
+      <div class="folha revela" data-demo>
+        <p class="falado" aria-live="polite"></p>
+        <div class="ficha">
+          <span class="carimbo" aria-hidden="true">Anotado!</span>
+          <dl>
+            <dt>Cliente</dt><dd data-campo="cliente"></dd>
+            <dt>Produto</dt><dd data-campo="produto"></dd>
+            <dt>Valor</dt><dd class="valor" data-campo="valor"></dd>
+            <dt>Vence</dt><dd data-campo="vence"></dd>
+          </dl>
+        </div>
+        <p class="ficha-nota">Antes de salvar, o app mostra tudo para você conferir e corrigir.</p>
+        <script type="application/json">[{"curta": "Anel, paga sexta", "frase": "Maria levou um anel de prata, 80 reais, paga sexta", "cliente": "Maria", "produto": "1 anel de prata", "valor": "R$ 80,00", "vence": "na próxima sexta"}, {"curta": "Perfume em 2 vezes", "frase": "Vendi um perfume pra Marta, R$ 89,90, em 2 vezes", "cliente": "Marta", "produto": "1 perfume", "valor": "2x de R$ 44,95", "vence": "você escolhe a 1ª data"}, {"curta": "Batom de 30 pila", "frase": "Rose levou um batom de 30 pila", "cliente": "Rose", "produto": "1 batom", "valor": "R$ 30,00", "vence": "você escolhe ao conferir"}, {"curta": "Calça, paga dia 10", "frase": "Joana levou uma calça de 120 reais, paga dia 10", "cliente": "Joana", "produto": "1 calça", "valor": "R$ 120,00", "vence": "dia 10"}]</script>
+      </div>
+    </div>
+  </section>
+
+  <section class="tom">
+    <div class="miolo">
+      <h2 class="revela">Da venda ao Pix em três toques</h2>
+      <p class="intro revela">Feito para usar no meio da venda, com a cliente na sua frente.</p>
+      <div class="tour" data-tour>
+        <div class="tour-botoes" role="tablist" aria-label="Como funciona">
+          <button class="massa" role="tab" id="t0" aria-selected="true" aria-controls="tour-tela" data-img="img/tela-inicio.webp" data-w="780" data-h="1688" data-alt="Tela inicial do Pendurai com o botão Falar venda. Dados de exemplo."><span class="n">1</span><span class="txt"><b>Fale</b><small>Toque no microfone e fale do seu jeito. Se preferir, digite a frase.</small></span></button>
+          <button class="massa" role="tab" id="t1" aria-selected="false" aria-controls="tour-tela" data-img="img/tela-confere.webp" data-w="780" data-h="1688" data-alt="Tela Confere aí com cliente, produto, valor e vencimento. Dados de exemplo."><span class="n">2</span><span class="txt"><b>Confira</b><small>O app mostra cliente, produto, valor, parcelas e vencimento. Errou algo, toque em Corrigir.</small></span></button>
+          <button class="massa" role="tab" id="t2" aria-selected="false" aria-controls="tour-tela" data-img="img/tela-cobrar.webp" data-w="780" data-h="1688" data-alt="Tela de cobrança com o botão Cobrar R$ 80,00 no WhatsApp. Dados de exemplo."><span class="n">3</span><span class="txt"><b>Cobre</b><small>No dia, o Pendurai lembra. Um toque abre o WhatsApp da cliente com a mensagem pronta. Você lê e envia.</small></span></button>
+        </div>
+        <figure class="tela-tour revela" role="tabpanel" id="tour-tela" aria-labelledby="t0"><div class="celular"><img src="img/tela-inicio.webp" width="780" height="1688" loading="lazy" alt="Tela inicial do Pendurai com o botão Falar venda. Dados de exemplo."></div></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="miolo">
+      <h2 class="revela">Entende do jeito que o Brasil fala</h2>
+      <p class="intro revela">Testamos o leitor com frases de várias regiões. Quando a frase fica ambígua, ele pede para você digitar o valor, em vez de chutar.</p>
+      <ul class="jeitos" data-jeitos aria-label="Jeitos de falar">
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="R$ 30,00">30 pila</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="R$ 30,00">30 conto</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="R$ 30,00">30 real</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="R$ 89,90">oitenta e nove e noventa</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="3 parcelas">em 3 vezes</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="3 parcelas">3x</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="3 parcelas">parcelado em 3</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="vence no dia 10">paga dia 10</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="vence na próxima sexta">paga sexta</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="vence na próxima segunda">acerta na segunda</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="vence amanhã">paga amanhã</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="vence em 7 dias">paga semana que vem</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="anota no fiado">pegou fiado</button></li>
+        <li><button type="button" class="chip" aria-pressed="false" data-ok="2 × R$ 15,00 = R$ 30,00">2 de 15 cada</button></li>
+      </ul>
+      <p class="entendeu" aria-live="polite"><span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span data-entendeu>Toque num jeito de falar.</span></p>
+    </div>
+  </section>
+
+  <section class="tom">
+    <div class="miolo zap">
+      <div class="revela">
+        <h2>A cobrança sai escrita, educada e com o Pix</h2>
+        <p class="intro">Você não precisa somar nem montar a mensagem. Este é o texto que o app gera, com a chave Pix que você cadastrou nos ajustes.</p>
+        <a class="botao pequeno" data-zap href="#lista"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5A9.4 9.4 0 0 0 3.9 16.7L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Zm0 17a7.6 7.6 0 0 1-3.9-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.6 7.6 0 1 1 12 19.5Zm4.2-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.2 6.2 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3Z"/></svg>Quero cobrar assim</a>
+      </div>
+      <div class="conversa esperando" data-conversa>
+        <div class="conversa-topo"><i aria-hidden="true">JR</i>Joana Reis</div>
+        <span class="digitando" aria-hidden="true"><i></i><i></i><i></i></span>
+        <p class="balao">Bom dia, Joana! Tudo bem? Aqui é da Loja da Rose.
+Passando pra lembrar da sua compra (2 blusas): R$ 80,00, que vence hoje (25/12).
+
+Pix: rose@exemplo.com
+
+Pix copia e cola:
+<span class="codigo">00020126380014br.gov.bcb.pix0116rose@exemplo.com…</span>
+Se já pagou, é só me avisar que eu dou baixa. Obrigada!</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="miolo">
+      <h2 class="revela">O que mais fica no caderno</h2>
+      <p class="intro revela">Tudo isso já está no app.</p>
+      <ul class="linhas revela">
+        <li><span class="ic azul" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><strong>Parcelas e pagamento parcial</strong><span>Pagou só uma parte? Você anota e o resto continua certo na ficha.</span></li>
+        <li><span class="ic rosa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><strong>Atrasadas separadas</strong><span>Quem já venceu aparece primeiro. O previsto dos próximos 30 dias fica à parte.</span></li>
+        <li><span class="ic verde" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18l-2.5-1.5L12 21l-2.5-1.5L7 21z"/><path d="M10 8h4M10 12h4"/></svg></span><strong>Recibo em PDF</strong><span>Mande o recibo da compra ou do pagamento pelo WhatsApp.</span></li>
+        <li><span class="ic amarelo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="m5 15 4-4 3 3 6-6"/></svg></span><strong>Quanto ganhei</strong><span>O caixa mostra o que entrou e o lucro das vendas em que você cadastrou o custo.</span></li>
+        <li><span class="ic azul" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><strong>Estoque</strong><span>Cadastre seus produtos com custo e preço e monte a venda com eles.</span></li>
+        <li><span class="ic verde" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21 20a6 6 0 0 0-4-5.6"/></svg></span><strong>Suas clientes</strong><span>Importe da agenda do celular ou do chip, sem digitar um por um.</span></li>
+        <li><span class="ic rosa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><strong>Cópia de segurança</strong><span>Guarde uma cópia com senha. Se trocar de celular, você recupera tudo.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="tom">
+    <div class="miolo privado revela">
+      <img src="img/caderno.webp" alt="" width="200" height="200">
+      <div>
+        <h2>Seu caderno fica no seu celular</h2>
+        <p>Não pede cadastro nem senha para começar e não tem anúncio. As vendas e as clientes ficam no aparelho, como no caderno de papel.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="preco" class="preco-sec">
+    <div class="miolo">
+      <h2 class="revela">Comece de graça</h2>
+      <p class="intro revela">Passou de 10 clientes, você escolhe se quer assinar.</p>
+      <div class="planos revela">
+        <div class="plano">
+          <h3>Grátis</h3>
+          <p class="preco">R$ 0</p>
+          <p>Até 10 clientes, sem prazo para acabar. Todas as funções.</p>
+        </div>
+        <div class="plano destaque">
+          <h3>Clientes sem limite</h3>
+          <div class="alterna" role="group" aria-label="Escolha o período"><button type="button" aria-pressed="true" data-p="m">Mensal</button><button type="button" aria-pressed="false" data-p="a">Anual</button></div>
+          <p class="preco" aria-live="polite" data-preco>R$ 17 <small>por mês</small></p>
+          <p data-preco-nota>21 dias grátis para testar antes da primeira cobrança.</p>
+        </div>
+      </div>
+      <p class="nota">A assinatura é feita e cancelada pela Google Play. O valor final aparece na Play antes de você confirmar.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="miolo">
+      <h2 class="revela">Perguntas</h2>
+      <div class="perguntas">
+        <details><summary>Preciso fazer cadastro?</summary><p>Não. Você abre o app e já anota a primeira venda.</p></details>
+        <details><summary>E se o app entender errado?</summary><p>Antes de salvar, ele mostra tudo na tela Confere aí. Você corrige com um toque. Se a frase ficar ambígua, ele pede para você digitar o valor.</p></details>
+        <details><summary>A cobrança vai sozinha?</summary><p>Não. O app abre o WhatsApp com a mensagem pronta e você decide se envia.</p></details>
+        <details><summary>Precisa de internet?</summary><p>Para anotar, não. As vendas, as fichas e as contas ficam no seu celular e funcionam sem internet. Falar a venda sem internet funciona se o celular tiver o português baixado para uso sem internet na voz do Google. Se não tiver, a voz usa a internet, e você pode digitar a frase. Para mandar a cobrança, o WhatsApp precisa de internet, como sempre.</p></details>
+        <details><summary>Funciona no meu celular?</summary><p>O Pendurai é para Android e vai sair pela Google Play. Hoje ele está em teste fechado.</p></details>
+        <details><summary>E se eu perder o celular?</summary><p>Faça a cópia de segurança com senha. No celular novo, você abre a cópia e o caderno volta.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="final" id="lista" data-loop>
+  <span class="obj s1" aria-hidden="true"><img src="img/sacola.webp" alt="" width="200" height="200"></span><span class="obj s2" aria-hidden="true"><img src="img/carteira.webp" alt="" width="200" height="200"></span><span class="obj s3" aria-hidden="true"><img src="img/agenda.webp" alt="" width="200" height="200"></span><span class="obj s4" aria-hidden="true"><img src="img/caderno.webp" alt="" width="200" height="200"></span>
+  <div class="miolo">
+    <h2>Entre na lista</h2>
+    <p>O botão abre uma conversa no WhatsApp com a gente. Esta página não guarda nenhum dado seu. Quando o Pendurai abrir na Google Play, você recebe o aviso por lá. Para sair da lista, é só pedir na conversa.</p>
+    <div class="acao"><a class="botao " data-zap href="#lista"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5A9.4 9.4 0 0 0 3.9 16.7L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Zm0 17a7.6 7.6 0 0 1-3.9-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.6 7.6 0 1 1 12 19.5Zm4.2-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.2 6.2 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3Z"/></svg>Quero entrar na lista</a></div>
+    <p class="outra">Vende fiado em loja, salão ou cozinha? <a href="index.html">Veja a página geral</a>.</p>
+  </div>
+</section>
+
+<footer class="rodape"><div class="miolo"><p>Pendurai, caderno de fiado por voz para Android.</p><nav class="legal" aria-label="Documentos"><a href="termos.html">Termos de uso</a><a href="privacidade.html">Privacidade</a><a href="seguranca.html">Segurança e cópia</a><a href="exclusao.html">Exclusão de dados</a><a href="cobranca.html">Cobrança justa</a></nav><p>Telas e mensagens com dados de exemplo.</p></div></footer>
+
+<div class="barra" aria-hidden="true"><a class="botao" data-zap href="#lista" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5A9.4 9.4 0 0 0 3.9 16.7L2.6 21.4l4.8-1.3A9.4 9.4 0 1 0 12 2.5Zm0 17a7.6 7.6 0 0 1-3.9-1.1l-.3-.2-2.8.8.8-2.7-.2-.3A7.6 7.6 0 1 1 12 19.5Zm4.2-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.2 6.2 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3Z"/></svg>Quero entrar na lista</a></div>
+<script src="pagina.js" defer></script>
+</body>
+</html>
