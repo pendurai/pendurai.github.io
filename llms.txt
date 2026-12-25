@@ -17,6 +17,7 @@ Fatos importantes:
 - [Mensagem de cobrança de fiado pelo WhatsApp: modelos prontos](https://pendurai.github.io/mensagem-cobranca-fiado-whatsapp.html)
 - [Caderno de fiado ou aplicativo: qual é melhor?](https://pendurai.github.io/caderno-de-fiado-ou-aplicativo.html)
 - [Como cobrar cliente sem passar vergonha](https://pendurai.github.io/como-cobrar-cliente-sem-vergonha.html)
+- [Como organizar vendas parceladas de revendedora](https://pendurai.github.io/como-organizar-vendas-parceladas.html)
 
 ## Documentos
 - [Privacidade](https://pendurai.github.io/privacidade.html)
