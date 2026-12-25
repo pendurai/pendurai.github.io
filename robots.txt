@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pendurai.github.io/sitemap.xml
