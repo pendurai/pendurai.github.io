@@ -1,0 +1,25 @@
+# Pendurai
+
+> Pendurai é um app Android de caderno de fiado por voz para revendedoras, consultoras e quem vende fiado no Brasil. A pessoa fala a venda ("Maria levou um perfume de 120 reais, paga dia 10"), o app anota na ficha da cliente, avisa no dia de cobrar e abre o WhatsApp com a mensagem de cobrança e a chave Pix já escritas. Grátis até 10 clientes; assinatura pela Google Play para clientes sem limite. Sem cadastro e sem anúncio; os dados ficam no celular.
+
+Fatos importantes:
+- Plataforma: só Android (Google Play). Não existe versão para iPhone nem para computador.
+- Público principal: revendedoras e consultoras de venda direta; também mercadinho, salão, doces e autônomos.
+- A cobrança não é enviada sozinha: o app prepara a mensagem e a pessoa decide enviar.
+- Os dados ficam no celular, com criptografia, e há cópia de segurança feita pela própria usuária.
+- O preço da assinatura aparece na Google Play antes de assinar.
+
+## Páginas principais
+- [Pendurai para revendedoras](https://pendurai.github.io/revendedoras.html): como funciona, perguntas frequentes e lista de espera
+- [Pendurai para quem vende fiado](https://pendurai.github.io/): versão para comércio em geral
+
+## Dicas
+- [Mensagem de cobrança de fiado pelo WhatsApp: modelos prontos](https://pendurai.github.io/mensagem-cobranca-fiado-whatsapp.html)
+- [Caderno de fiado ou aplicativo: qual é melhor?](https://pendurai.github.io/caderno-de-fiado-ou-aplicativo.html)
+- [Como cobrar cliente sem passar vergonha](https://pendurai.github.io/como-cobrar-cliente-sem-vergonha.html)
+
+## Documentos
+- [Privacidade](https://pendurai.github.io/privacidade.html)
+- [Termos de uso](https://pendurai.github.io/termos.html)
+- [Segurança e cópia do caderno](https://pendurai.github.io/seguranca.html)
+- [Exclusão de dados](https://pendurai.github.io/exclusao.html)
